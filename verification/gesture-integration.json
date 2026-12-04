@@ -1,0 +1,15 @@
+{
+  "origin": "http://127.0.0.1:5173",
+  "passed": true,
+  "fixture": "Synthetic landmark packets and stubbed GL draw calls isolate gesture-to-game wiring. Separate real WebGL and MediaPipe checks: browser-qa.json.",
+  "checks": [
+    "Synthetic full-body calibration, deployment and recovery dwell",
+    "Index curl fires once, held curl cannot repeatedly fire",
+    "Tracking loss freezes movement, firing and survival timer",
+    "Recovery with held curl cannot fire; deliberate extension re-arms firing",
+    "Two-hand packet equips rifle through dwell",
+    "Open palm deploys temporary shield",
+    "Calibrated hip lowering crouches"
+  ],
+  "errors": []
+}

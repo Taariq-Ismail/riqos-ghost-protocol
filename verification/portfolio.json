@@ -1,0 +1,87 @@
+{
+  "city": {
+    "origin": "http://localhost:4173",
+    "checks": [
+      "All 16 addresses have separate visible labels and unobstructed centre hit targets; six instanced vehicle draws and city draw-call budget",
+      "Mouse orbit, scroll zoom, right-button pan, keyboard pan/zoom and reset",
+      "All configured 3D buildings: hover identity, raycast click, correct destination and exact camera return",
+      "Cinematic approach changes camera; reduced-motion entry is immediate",
+      "Live Apple Music preview, artwork, persistence through scene/dialog, next/previous, seek, volume and mute",
+      "Four optimised films load only on tap, play with valid posters and stay muted without interrupting music",
+      "All seven professional service options, prices, validation, encoded email draft and preserved form values; no real enquiry sent",
+      "Project and scene deep links, direct bookmarks, reload, back/forward and Escape",
+      "Mobile touch orbit, pinch zoom, two-finger pan, actual building tap, menu and 30 responsive layouts",
+      "WebGL failure keeps all configured addresses available; no-JavaScript project content and enquiry fallback",
+      "All obsolete HTTP routes redirect into RIQOS WORLD; all project thumbnails load; pharmacy live screenshot and Approval pending retained"
+    ],
+    "performance": {
+      "city": {
+        "fps": 3.9,
+        "drawCalls": 104,
+        "triangles": 53892,
+        "geometries": 45,
+        "textures": 2,
+        "pixelRatio": 0.85,
+        "environmentMotion": true,
+        "frames": 33,
+        "vehicles": 21,
+        "vehicleDrawCalls": 6
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+    },
+    "layouts": 30,
+    "a11y": [
+      {
+        "name": "desktop-city",
+        "violations": []
+      },
+      {
+        "name": "studio",
+        "violations": []
+      },
+      {
+        "name": "archive",
+        "violations": []
+      },
+      {
+        "name": "hq",
+        "violations": []
+      },
+      {
+        "name": "office",
+        "violations": []
+      },
+      {
+        "name": "mobile-city",
+        "violations": []
+      },
+      {
+        "name": "mobile-studio",
+        "violations": []
+      }
+    ],
+    "errors": [],
+    "missing": []
+  },
+  "liveIntegration": {
+    "origin": "https://riqos-world.pages.dev",
+    "checks": [
+      {
+        "width": 1440,
+        "buildingEntrance": true,
+        "liveAppOpened": true,
+        "canonical": true,
+        "thumbnail": true,
+        "errors": []
+      },
+      {
+        "width": 390,
+        "buildingEntrance": true,
+        "liveAppOpened": true,
+        "canonical": true,
+        "thumbnail": true,
+        "errors": []
+      }
+    ]
+  }
+}

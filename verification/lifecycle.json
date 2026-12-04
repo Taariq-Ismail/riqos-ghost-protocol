@@ -1,0 +1,12 @@
+{
+  "origin": "https://riqos-ghost-protocol.pages.dev",
+  "passed": true,
+  "fixture": "GL draw calls are stubbed, voice is mocked, and only the game-over phase advances simulation frames faster. No claim of real speech recognition or measured GPU speed.",
+  "checks": [
+    "Voice requires explicit opt-in; mocked final reload command routes to timed inventory reload",
+    "Mocked night-vision command toggles optics; withdrawing consent stops recognition",
+    "Real sentry AI and projectiles produce game over; results and personal best persist",
+    "Instant redeployment resets health, score, inventory and game-over state"
+  ],
+  "errors": []
+}

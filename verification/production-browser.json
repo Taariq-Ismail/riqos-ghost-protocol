@@ -1,0 +1,40 @@
+{
+  "origin": "https://riqos-ghost-protocol.pages.dev",
+  "checks": [
+    "No camera or microphone request on arrival",
+    "Camera-free deployment, movement and wave spawn",
+    "Firing consumes ammo and timed reload restores magazine",
+    "Crouch, rifle equip, shield and shader night vision",
+    "Pause freezes simulation; explicit graphics settings apply",
+    "Real self-hosted MediaPipe executes both models on synthetic camera frames; no person cannot calibrate or deploy",
+    "Camera cancellation tears down stream and worker",
+    "Desktop and 320/390px layouts, scrollable manual and visible controls",
+    "Touch deployment and firing",
+    "Camera permission denial explains recovery; keyboard play still works"
+  ],
+  "errors": [],
+  "missing": [],
+  "performance": [
+    {
+      "viewport": "640x480",
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "fps": 4,
+      "draws": 82,
+      "triangles": 147711,
+      "tier": "low",
+      "pixelRatio": 0.7,
+      "geometries": 106,
+      "textures": 20
+    },
+    {
+      "visionMs": 102.2000000178814,
+      "syntheticCamera": true
+    }
+  ],
+  "limits": [
+    "Synthetic video and landmark checks do not verify physical gesture accuracy.",
+    "Software WebGL measurements do not establish Intel GPU performance.",
+    "Real speech recognition needs a person and microphone."
+  ],
+  "passed": true
+}
