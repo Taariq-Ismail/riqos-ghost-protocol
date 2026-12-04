@@ -1,4 +1,18 @@
-# Verification — 4 December 2026
+# Tracking reliability update — 4 December 2026
+
+This update addresses the repeated lockout reported during physical play. The previous control path required visible knees for shooting and reset a 600 ms recovery timer whenever packets were more than 300 ms apart. It also treated left/right handedness confidence as hand-presence confidence.
+
+- One-hand calibration now takes two seconds and supports seated framing. Torso and legs are optional for aiming, firing and shielding; missing joints disable only their own movement controls. The camera preview is visible inside calibration.
+- Hand tracking runs on every 480×360 frame; pose inference runs every third frame. The loop no longer adds a delay proportional to the previous inference cost.
+- Slow, steady input adapts its freshness window instead of repeatedly re-entering recovery. Explicit hand loss immediately neutralises actions; the compact warning waits for sustained loss. Aiming resumes on the first valid hand packet, and firing requires deliberate re-extension after loss. Captured frames older than 1.5 seconds are rejected.
+- Weapon-hand identity is maintained across detection order changes. Brief support-hand loss does not change rifles mid-trigger. A relaxed thumb, two folded outer fingers and a milder index bend are accepted, with an explicit ARMED / CURL INDEX cue.
+- **32 automated tests pass**, including no-body firing, knee occlusion, uncertain handedness, 400–600 ms cadence, stale frames, hand loss and deliberate trigger rearming.
+- The targeted browser regression passed with **actual WebGL drawing enabled** and synthetic landmark packets delayed 450 ms. It verified hands-only calibration, multiple rounds fired, hidden knees, safe loss/recovery, rifle, shield and crouch. This is controlled-input evidence, not a claim of physical webcam accuracy.
+- A real MediaPipe worker check on six blank 480×360 images confirmed hand inference on every frame and pose on frames 1 and 4. After warm-up, observed hand-only calls across local and live checks were approximately 26–45 ms on this test environment. This is not a physical tracking benchmark.
+
+Targeted update evidence is stored in `verification/tracking-update.json`. The original release measurements below are historical and do not establish the accuracy or performance of this revised tracking pipeline on the user's webcam.
+
+# Initial release verification — 4 December 2026
 
 Game: https://riqos-ghost-protocol.pages.dev/  
 World entrance: https://riqos-world.pages.dev/world/ghost-protocol  

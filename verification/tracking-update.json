@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-04",
+  "deployment": "https://5a409f81.riqos-ghost-protocol.pages.dev",
+  "production": "https://riqos-ghost-protocol.pages.dev/",
+  "bundle": "index-MH7hy3bk.js",
+  "unitTests": {
+    "passed": 32,
+    "command": "npm test"
+  },
+  "build": "passed",
+  "gestures": {
+    "origin": "https://riqos-ghost-protocol.pages.dev",
+    "passed": true,
+    "realRender": true,
+    "fixture": "Synthetic landmark packets delayed 450ms, real unmodified WebGL drawing. Separate real MediaPipe startup check: browser-qa.json.",
+    "checks": [
+      "Hands-only calibration with uncertain handedness and a relaxed thumb; visible calibration preview",
+      "Index curl survives a left/right classification flip and fires once; held curl cannot repeatedly fire",
+      "Occluded knees preserve body-independent aiming and firing",
+      "True hand loss stops actions; sustained loss shows the compact warning",
+      "Immediate aiming recovery; held curl cannot shoot until index deliberately re-extends",
+      "Two-hand packet equips rifle through dwell",
+      "Open palm deploys temporary shield",
+      "Calibrated hip lowering crouches",
+      "Actual WebGL drawing stays enabled through calibration and firing with 450ms delayed landmark packets"
+    ],
+    "errors": []
+  },
+  "vision": {
+    "origin": "https://riqos-ghost-protocol.pages.dev",
+    "passed": true,
+    "input": "Blank synthetic 480x360 images; real self-hosted MediaPipe WASM and models, no GL stubbing",
+    "results": [
+      {
+        "ms": 198.2000000178814,
+        "handMs": 93.90000000596046,
+        "poseFresh": true,
+        "handCount": 0
+      },
+      {
+        "ms": 28.400000005960464,
+        "handMs": 28.400000005960464,
+        "poseFresh": false,
+        "handCount": 0
+      },
+      {
+        "ms": 26.200000017881393,
+        "handMs": 26.200000017881393,
+        "poseFresh": false,
+        "handCount": 0
+      },
+      {
+        "ms": 40.19999998807907,
+        "handMs": 26,
+        "poseFresh": true,
+        "handCount": 0
+      },
+      {
+        "ms": 26.80000001192093,
+        "handMs": 26.80000001192093,
+        "poseFresh": false,
+        "handCount": 0
+      },
+      {
+        "ms": 26,
+        "handMs": 26,
+        "poseFresh": false,
+        "handCount": 0
+      }
+    ]
+  },
+  "limits": "Gesture packets are synthetic; WebGL drawing and MediaPipe runtime checks are real. Physical webcam accuracy on the user device remains unmeasured."
+}
