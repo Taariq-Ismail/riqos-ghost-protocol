@@ -1,0 +1,78 @@
+{
+  "license": "Poly Haven assets are CC0: https://polyhaven.com/license",
+  "models": "Google MediaPipe: Apache-2.0, https://github.com/google-ai-edge/mediapipe",
+  "assets": [
+    {
+      "id": "concrete_moss",
+      "channel": "diff",
+      "source": "https://polyhaven.com/a/concrete_moss",
+      "license": "CC0-1.0",
+      "path": "/textures/concrete_moss-diff.webp",
+      "bytes": 71894
+    },
+    {
+      "id": "forest_ground_04",
+      "channel": "diff",
+      "source": "https://polyhaven.com/a/forest_ground_04",
+      "license": "CC0-1.0",
+      "path": "/textures/forest_ground_04-diff.webp",
+      "bytes": 322098
+    },
+    {
+      "id": "pine_bark",
+      "channel": "diff",
+      "source": "https://polyhaven.com/a/pine_bark",
+      "license": "CC0-1.0",
+      "path": "/textures/pine_bark-diff.webp",
+      "bytes": 148144
+    },
+    {
+      "id": "fern_02",
+      "type": "model",
+      "source": "https://polyhaven.com/a/fern_02",
+      "license": "CC0-1.0",
+      "path": "/models/fern_02.glb",
+      "bytes": 160620,
+      "sha256": "3eb64a5bd8f71d3a127e75f563b5dd80a89a4f70642f47bbd7a6565628d4a161"
+    },
+    {
+      "id": "rock_moss_set_01",
+      "type": "model",
+      "source": "https://polyhaven.com/a/rock_moss_set_01",
+      "license": "CC0-1.0",
+      "path": "/models/rock_moss_set_01.glb",
+      "bytes": 337600,
+      "sha256": "a6ebd654d2362f9df2ba96148a227e881402b55e76fe420faa5f9cf4fe95c79b"
+    },
+    {
+      "id": "forest_ground_04",
+      "channel": "normal",
+      "source": "https://polyhaven.com/a/forest_ground_04",
+      "license": "CC0-1.0",
+      "path": "/textures/forest_ground_04-normal.webp",
+      "bytes": 374052
+    },
+    {
+      "id": "pine_bark",
+      "channel": "normal",
+      "source": "https://polyhaven.com/a/pine_bark",
+      "license": "CC0-1.0",
+      "path": "/textures/pine_bark-normal.webp",
+      "bytes": 284802
+    },
+    {
+      "id": "concrete_moss",
+      "channel": "normal",
+      "source": "https://polyhaven.com/a/concrete_moss",
+      "license": "CC0-1.0",
+      "path": "/textures/concrete_moss-normal.webp",
+      "bytes": 145096
+    },
+    {
+      "id": "fir_tree_01",
+      "source": "https://polyhaven.com/a/fir_tree_01",
+      "license": "CC0-1.0",
+      "usage": "Scanned fir branch diffuse and opacity, compressed to 1K WebP"
+    }
+  ]
+}
